@@ -1,4 +1,4 @@
-# Hi there! I'm Jorge Luis Vargas Hernandez 👋
+# Hi there! I'm Jorge 👋
 
 I am a **Computer Systems Engineering** student and software developer passionate about cloud infrastructure design and building interactive experiences. I am currently on the path to becoming an **AWS Certified Solutions Architect**.
 
